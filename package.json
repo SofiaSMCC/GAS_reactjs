@@ -1,0 +1,27 @@
+{
+  "name": "gas_reactjs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SofiaSMCC/GAS_reactjs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/SofiaSMCC/GAS_reactjs/issues"
+  },
+  "homepage": "https://github.com/SofiaSMCC/GAS_reactjs#readme",
+  "dependencies": {
+    "@types/google-apps-script": "^2.0.8"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.1.18"
+  }
+}
