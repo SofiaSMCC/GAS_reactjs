@@ -1,3 +1,7 @@
+/*
+.evaluate() - procesa la plantilla HTML y detecta errores antes de enviarla al navegador
+*/
+
 const doGet = () =>
   HtmlService.createTemplateFromFile("frontend/index")
     .evaluate()

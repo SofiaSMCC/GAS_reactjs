@@ -1,19 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <?!= include('frontend/config/cdn') ?>
+  </head>
+
+  <body>
+    <div id="root"></div>
+  </body>
+
+  <components style="display: none">
+    <!-- constantes -->
     <?!= include('frontend/config/constantesCdn') ?>
-</head>
 
-<body>
-    <div id="root">  </div>
-</body>
+    <!-- rutas -->
+    <?!= include('frontend/routes/Routes') ?>
 
-<components style="display: none;">
+    <!-- vistas -->
+    <?!= include('frontend/views/Inicio') ?> <?!=
+    include('frontend/views/formularios/formularioRegistro') ?> <?!=
+    include('frontend/components/Header') ?>
+
+    <!-- componente raíz -->
     <?!= include('frontend/App') ?>
-</components>
-
+  </components>
 </html>

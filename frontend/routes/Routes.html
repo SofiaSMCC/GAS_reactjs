@@ -1,0 +1,18 @@
+<script type="text/babel">
+  function Routes() {
+    return (
+      <Router>
+        <Header />
+        <Redirect to="/" />
+        <Switch>
+          <Route exact path="/" component={Inicio} />
+          <Route
+            exact
+            path="/formularioRegistro/"
+            component={FormularioRegistro}
+          />
+        </Switch>
+      </Router>
+    );
+  }
+</script>
